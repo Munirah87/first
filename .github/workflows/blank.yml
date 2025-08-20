@@ -1,0 +1,22 @@
+name:
+lint
+
+on:
+push
+
+jobs:
+linter:
+runs-on: ubuntu-latest
+steps:
+-uses: action/checkout@v3
+-name:
+install eslint 
+run: nmp install--save-dev eslint
+-name :
+run list 
+run: npx eslint *.js
+
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build,
+          echo test, and deploy your project.
